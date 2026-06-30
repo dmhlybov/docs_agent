@@ -2,7 +2,7 @@ from core.services.request import create_item_crm
 from infrastructure.nomenclature import infra_nomenclature_doc
 
 
-CONFIDENCE_THRESHOLD = 0.7
+CONFIDENCE_THRESHOLD = 0.9
 
 
 async def infra_pipeline(doc: bytes, model: str):

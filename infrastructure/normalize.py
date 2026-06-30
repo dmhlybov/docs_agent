@@ -31,5 +31,7 @@ async def infra_normalize_doc(
         user_prompt = json.dumps(invalid_json, ensure_ascii=False)
         tmp_json = await request(user_prompt, "parse", model, schema=ParseDocsSchema)
         parse_result = valid_json + tmp_json
+    else:
+        parse_result = valid_json
 
     return parse_result

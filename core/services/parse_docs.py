@@ -4,7 +4,6 @@ from typing import Optional
 import pandas as pd
 from rapidfuzz import process, fuzz
 
-
 # Синонимы для заголовка таблицы
 COLUMN_SYNONYMS = {
     "тип": "kind",
@@ -101,7 +100,7 @@ def _normalize_value(
 
 def parse(doc: bytes) -> pd.DataFrame:
 
-    for i in range(5):
+    for i in range(10):
         try:
             df = pd.read_excel(io.BytesIO(doc), header=i)
         except Exception:
